@@ -93,7 +93,7 @@ In `release` mode, go deepest on the change range and everything it touches: cal
 - Compute the change set: the files, commits and backlog items in CHANGE_RANGE.
 - Build a hotspot map of files that change often and are also complex. Use git history and a complexity tool.
 - Run the build, the tests with coverage, and the available analyzers once. Save the output under SCRATCH_DIR so every lens works from the same measurements instead of running them again. Note anything that would not run, and why.
-- 
+
 **Step 2: Review the lenses.** Work through the lenses in section 7. Subagents are optional. Use them when your harness supports them and the system is large enough to gain from parallel work.
  
 *Without subagents:* work through the lenses yourself, one at a time, and write down each lens's findings before you start the next.
